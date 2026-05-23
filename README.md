@@ -181,13 +181,6 @@ Dashboard:
 http://localhost:8501
 ```
 
-## Resume description
-
-**Enterprise LangChain Ops Copilot**  
-*Python, LangChain, FastAPI, Streamlit, SQLite, Scikit-learn, Docker, GitHub Actions*
-
-Built a production-style enterprise AI copilot using LangChain for citation-backed RAG, operational ticket triage, tool-based decision workflows, evaluation, monitoring, and feedback logging. Developed FastAPI endpoints, a Streamlit observability dashboard, SQLite audit storage, Docker deployment, and GitHub Actions CI.
-
 ## Safety and limitations
 
 This is a portfolio and educational project. It uses synthetic/sample documents and deterministic local generation by default. It should not be used for real operational decisions without human review, stronger security controls, access control, production monitoring, and domain-specific validation.
