@@ -1,0 +1,9 @@
+[project]
+name = "enterprise-langchain-ops-copilot"
+version = "0.1.0"
+description = "Production-style LangChain enterprise operations copilot with RAG, tools, evaluation, monitoring, API, and dashboard."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

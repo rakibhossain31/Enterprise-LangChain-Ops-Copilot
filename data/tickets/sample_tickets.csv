@@ -1,0 +1,5 @@
+title,description,impact,urgency,customer_tier
+Payment authorization timeouts for enterprise customers,Checkout failures increased after deployment and p95 latency doubled.,high,high,enterprise
+Possible token exposed in support ticket,A user pasted an API token into a ticket while debugging access issues.,high,high,standard
+Finance dashboard missing rows,Daily revenue dashboard has missing partitions after an ETL schema change.,medium,high,premium
+Cloud bill forecast exceeds budget,Compute spend is up 30 percent due to idle notebooks and duplicated jobs.,medium,medium,standard

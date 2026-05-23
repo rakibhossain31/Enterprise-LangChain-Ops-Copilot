@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should we do if checkout latency increases after a deploy?",
+    "expected_source": "checkout_latency_runbook.md",
+    "expected_terms": [
+      "deployments",
+      "latency",
+      "rollback",
+      "incident"
+    ]
+  },
+  {
+    "question": "What is the response if a token is exposed?",
+    "expected_source": "security_access_policy.md",
+    "expected_terms": [
+      "revoke",
+      "logs",
+      "rotate",
+      "security"
+    ]
+  },
+  {
+    "question": "How should we handle missing rows in an executive dashboard?",
+    "expected_source": "data_quality_playbook.md",
+    "expected_terms": [
+      "schema",
+      "quarantine",
+      "stakeholders",
+      "backfill"
+    ]
+  },
+  {
+    "question": "What should be checked for a cloud cost anomaly?",
+    "expected_source": "cloud_cost_governance.md",
+    "expected_terms": [
+      "spend",
+      "idle",
+      "budgets",
+      "storage"
+    ]
+  }
+]
